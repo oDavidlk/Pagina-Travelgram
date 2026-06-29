@@ -44,3 +44,7 @@ a:hover {
 .surface-color {
     background-color: var(--surface-color);
 }
+header, nav {
+    padding: 32px;
+    
+}
