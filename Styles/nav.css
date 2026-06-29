@@ -15,12 +15,18 @@ display: flex;
 }
 
 nav li {
-   
+   font: var(--text) ;
+   color: var(--text-color-secondary);
    }
 
 nav li:last-child img {
     width: 40px;
     height: 40px;
     object-fit: cover;
+}
+
+header, nav {
+    padding: 32px;
+    
 }
 

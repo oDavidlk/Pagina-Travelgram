@@ -7,6 +7,7 @@ header {
     flex-direction: column;
     list-style: none;
     gap: 16px;
+    width: 286px;
 
 }
 
@@ -29,6 +30,11 @@ header li {
 #Profile h1 {
     font: var(--text-lg);
     color: var(--text-color-primary);
+}
+
+#Profile p, ul {
+    font: var(--text-md);
+    color: var(--text-color-secondary);
 }
 
 #conteudo {

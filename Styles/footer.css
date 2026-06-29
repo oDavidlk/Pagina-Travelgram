@@ -1,0 +1,13 @@
+footer {
+    display: flex;
+    justify-content: space-between;
+    padding-inline: 32px;
+    padding-block: 24px;
+    font: 14px/150% var(--font-family);
+    color: var(--text-color-secondary);
+    }
+    
+    #termos {
+        display: flex;
+        gap: 24px;
+    }
